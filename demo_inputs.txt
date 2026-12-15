@@ -1,0 +1,53 @@
+# Blood Bank Management System - Demo Test Inputs
+
+## Test 1: Add Donor
+Menu Option: 1
+Donor ID: 11
+Name: Ahmed
+Blood Group: A+
+City: Lahore
+Expected Result: Donor added successfully.
+
+## Test 2: Display Donors
+Menu Option: 3
+Expected Result: Display all 11 donors.
+
+## Test 3: Search Donor
+Menu Option: 4
+Blood Group: A+
+Expected Result: Display A+ donors.
+
+## Test 4: Add Blood Request
+Menu Option: 5
+Request ID: 101
+Patient Name: Ali
+Blood Group: B+
+Hospital: Jinnah
+Expected Result: Request added successfully.
+
+## Test 5: View Pending Requests
+Menu Option: 7
+Expected Result: Display pending requests.
+
+## Test 6: Process Request
+Menu Option: 6
+Expected Result: Request processed and removed from queue.
+
+## Test 7: View Blood Stock
+Menu Option: 8
+Expected Result: Display available blood stock.
+
+## Test 8: Update Blood Stock
+Menu Option: 9
+Blood Group: A+
+Change: 10
+Expected Result: A+ stock increases to 60 units.
+
+## Test 9: Check Blood Compatibility
+Menu Option: 11
+Blood Group: O-
+Expected Result: Display all eight compatible blood groups.
+
+## Test 10: Exit
+Menu Option: 0
+Expected Result: Program closes successfully.
