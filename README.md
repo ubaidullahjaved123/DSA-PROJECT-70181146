@@ -27,4 +27,4 @@ The Blood Bank Management System is a C++ application used to manage blood donor
 4. Select an option from the displayed menu.
 
 ## Demo Video
-https://drive.google.com/file/d/1AHEg8dZwrGU3tZ9AWs7Lpj6PhTdnFKV0/view?usp=sharing
+https://drive.google.com/file/d/1i7lZ3CCAQi_srs1CZNtmtySB_h2sK-gB/view?usp=sharing
